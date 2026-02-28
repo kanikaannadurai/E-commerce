@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cart</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<h1 class="title">🛒 My Shopping Cart</h1>
+
+<div class="cart">
+
+    <!-- Item -->
+    <div class="item" data-price="799">
+        <img src="ethinic.webp">
+        <div class="details">
+            <h2>Ethnic Dress</h2>
+            <p>Price: ₹799</p>
+
+            <div class="qty-box">
+                <button onclick="change(this,-1)">−</button>
+                <span class="qty">1</span>
+                <button onclick="change(this,1)">+</button>
+            </div>
+
+            <button class="remove" onclick="removeItem(this)">Remove</button>
+        </div>
+    </div>
+
+    <div class="item" data-price="999">
+        <img src="westernde.jpg">
+        <div class="details">
+            <h2>Western Dress</h2>
+            <p>Price: ₹999</p>
+
+            <div class="qty-box">
+                <button onclick="change(this,-1)">−</button>
+                <span class="qty">1</span>
+                <button onclick="change(this,1)">+</button>
+            </div>
+
+            <button class="remove" onclick="removeItem(this)">Remove</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="summary">
+    <h2>Total: ₹<span id="total">0</span></h2>
+    <button class="checkout">Checkout</button>
+</div>
+
+<script src="cart.js"></script>
+</body>
+</html>
